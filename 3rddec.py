@@ -9,7 +9,7 @@ year=3
 print(college, year)
 
 #Conditional Statement
-attendance=72
+attendance=76
 if attendance>=75:
     print("You can write the exam")
 else:
